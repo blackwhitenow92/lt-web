@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="BT3" />
+        <module name="BT2" />
+        <module name="BT5" />
+        <module name="BT4" />
+        <module name="BT9 (1)" />
+        <module name="BT7" />
+        <module name="BT6" />
+        <module name="BT9" />
+        <module name="BT8" />
+        <module name="BT1" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
